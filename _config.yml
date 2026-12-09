@@ -1,0 +1,10 @@
+title: zehalor
+lang: zh-CN
+url: https://zehalor.github.io
+permalink: /:categories/:year/:month/:day/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

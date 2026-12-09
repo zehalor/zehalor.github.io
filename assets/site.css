@@ -1,0 +1,148 @@
+:root {
+  color-scheme: light;
+  background: #f8f6ef;
+  color: #222923;
+  font-family: system-ui, "Microsoft YaHei", sans-serif;
+  line-height: 1.65;
+  --ink-muted: #4f5a50;
+  --accent: #235741;
+  --rule: #cbd1c6;
+}
+
+body {
+  margin: 0;
+}
+
+.shell {
+  width: min(52rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--rule);
+}
+
+.header-inner,
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+}
+
+.header-inner {
+  justify-content: space-between;
+  padding-block: 1rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.24em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.site-name {
+  font-weight: 750;
+}
+
+.site-header a {
+  text-decoration: none;
+}
+
+.site-header a:hover,
+.site-header a[aria-current="page"] {
+  text-decoration: underline;
+}
+
+main {
+  padding-block: clamp(2.5rem, 8vw, 6rem) 4rem;
+}
+
+.page-heading {
+  margin-bottom: 2rem;
+}
+
+h1,
+h2 {
+  font-family: Georgia, "Songti SC", SimSun, serif;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 7vw, 4.25rem);
+}
+
+.home-heading {
+  margin-bottom: clamp(2rem, 6vw, 4rem);
+}
+
+.page-heading p,
+.section-link p,
+.empty,
+time {
+  color: var(--ink-muted);
+}
+
+.section-list,
+.post-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+}
+
+.section-link,
+.post-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.section-link {
+  align-items: center;
+  text-decoration: none;
+}
+
+.section-link:hover h2 {
+  text-decoration: underline;
+}
+
+.section-link h2 {
+  margin: 0;
+  font-size: clamp(1.35rem, 3.5vw, 2rem);
+}
+
+.section-link p {
+  margin: 0.4rem 0 0;
+}
+
+.section-link span {
+  font-size: 1.4rem;
+}
+
+time {
+  white-space: nowrap;
+}
+
+.page-heading time {
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.article-body img {
+  max-width: 100%;
+  height: auto;
+}
+
+.article-body pre {
+  overflow: auto;
+  padding: 1rem;
+  background: #eeeee5;
+}
