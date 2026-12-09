@@ -1,0 +1,7 @@
+main:
+  - title: 随笔
+    url: /essays/
+  - title: Lean 与数学
+    url: /math/
+  - title: 专业课程（IEEE/CS）
+    url: /courses/

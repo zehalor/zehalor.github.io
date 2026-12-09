@@ -1,0 +1,14 @@
+zh-CN:
+  recent_posts: 最新文章
+  skip_links: 跳转链接
+  skip_primary_nav: 跳转到主导航
+  skip_content: 跳转到正文
+  skip_footer: 跳转到页脚
+  menu_label: 打开或关闭菜单
+  search_label: 打开或关闭搜索
+  search_label_text: 搜索文章
+  search_placeholder_text: 搜索文章
+  date_label: 日期
+  toc_label: 本文目录
+  feed_label: RSS 订阅
+  powered_by: 由以下项目提供支持

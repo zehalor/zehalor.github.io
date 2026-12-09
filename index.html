@@ -1,20 +1,4 @@
 ---
-layout: default
-title: 首页
+layout: home
+author_profile: true
 ---
-<header class="page-heading home-heading">
-  <h1>zehalor 的博客</h1>
-</header>
-<ul class="section-list">
-  {% for section in site.data.sections %}
-    <li>
-      <a class="section-link" href="{{ section.url | relative_url }}">
-        <div>
-          <h2>{{ section.title | escape }}</h2>
-          <p>{{ section.description | escape }}</p>
-        </div>
-        <span aria-hidden="true">↗</span>
-      </a>
-    </li>
-  {% endfor %}
-</ul>
